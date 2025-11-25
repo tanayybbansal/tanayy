@@ -6,22 +6,23 @@ function Projects() {
   const projectData = [
     {
       title: "Portfolio Website",
-      img: "/src/assets/images/project1.png",
+      img: "/src/assets/images/port.jpg",
       desc: "A modern personal portfolio built with React and Tailwind CSS.",
+      link: "#",
+    },
+     {
+      title: "E-Commerce Website",
+      img: "/src/assets/images/amazon.png",
+      desc: "E-commerce frontend with smooth UI and responsive product pages.",
       link: "#",
     },
     {
       title: "UI Dashboard",
-      img: "/src/assets/images/project2.png",
+      img: "/src/assets/images/dash.png",
       desc: "Clean admin dashboard design inspired by modern UI trends.",
       link: "#",
     },
-    {
-      title: "E-Commerce Website",
-      img: "/src/assets/images/project3.png",
-      desc: "E-commerce frontend with smooth UI and responsive product pages.",
-      link: "#",
-    },
+  
   ];
 
   return (

@@ -74,7 +74,7 @@ function Hero() {
         <div className="space-y-3 mt-16 sm:mt-20">
           <h1 className="text-4xl sm:text-6xl lg:text-8xl font-bold">CREATIVE</h1>
           <h1 className="text-4xl sm:text-6xl lg:text-8xl font-bold">UI 
-             & UX</h1>
+             </h1>
           <h1 className="text-4xl sm:text-6xl lg:text-8xl font-bold text-[#00ADB5]">
             DESIGNER
           </h1>
