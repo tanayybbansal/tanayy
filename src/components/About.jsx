@@ -57,7 +57,7 @@ function About() {
             About <span className="text-[#00ADB5]">me</span>
           </h1>
 
-          <p className="text-base sm:text-lg lg:text-xl leading-relaxed mt-6">
+          <p className="text-base sm:text-lg lg:text-xl  mt-6">
             Hey! I’m Tanay Bansal, a final-year BCA student  with a 
             passion for creating beautiful, functional, and interactive digital 
             experiences. My journey into web development started with curiosity — 
